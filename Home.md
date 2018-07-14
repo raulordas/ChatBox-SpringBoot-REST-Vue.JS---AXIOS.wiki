@@ -5,5 +5,5 @@
 
 ### Para comprobar su funcionamiento, basta con clonar el proyecto en cualquier IDE y ejecutar el app como Java Application. Después, en la carpeta frontend chatbox encontraremos dos archivos HTML. Los abrimos y los situamos en paralelo para visualizar comódamente su funcionamiento. ¡Ya solo queda disfrutar!
 
-[demo](https://user-images.githubusercontent.com/35290259/42725201-262a4bae-8780-11e8-9963-e67f342e68d5.PNG)
+![](https://user-images.githubusercontent.com/35290259/42725201-262a4bae-8780-11e8-9963-e67f342e68d5.PNG)
 
