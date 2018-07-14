@@ -1,0 +1,6 @@
+# ChatBox App
+## Sencilla aplicación demostrativa de un flujo de intercambio de información entre cliente y servidor utilizando como Backend SpringBoot y un controlador REST. Por otro lado, se implementa un frontend utilizando el framework progresivo Vue.js junto con la libreria AXIOS para realizar las peticiones y recibir las respuestas del servidor.
+
+### El objetivo de la aplicación no es otro que ilustrar con un ejemplo sencillo como se produce el intercambio de datos entre cliente y servidor. En ningún caso pretende transmitir que esta sea la forma idónea para desarrollar un módulo de chat. Su filosofía se asemeja al de la herramienta para testeo de peticiones y respuestas conocida como Postman.
+
+
